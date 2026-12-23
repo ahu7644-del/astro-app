@@ -90,14 +90,14 @@ Hold <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>Space</kbd> and talk, or click the micro
 
 ## How often it gets it right
 
-| App | Right | Wrong |
-|:--|--:|--:|
-| **Astro 0.9.0** with `gpt-6-luna` | 26 | 2 |
-| Freefall with `gpt-6-luna` | 26 | 4 |
-| Freefall with `claude-haiku-5.5` | 26 | 4 |
-| Freefall with `gemini-3.1-flash-lite` | 20 | 10 |
-| NanoSkydive with a local model | 20 | 4 |
-| FlashCUA | 37 | 13 |
+| App | Right | Wrong | Tries |
+|:--|--:|--:|--:|
+| **Astro 0.9.0** with `gpt-6-luna` | 93% | 7% | 28 |
+| Freefall with `gpt-6-luna` | 87% | 13% | 30 |
+| Freefall with `claude-haiku-5.5` | 87% | 13% | 30 |
+| Freefall with `gemini-3.1-flash-lite` | 67% | 33% | 30 |
+| NanoSkydive with a local model | 83% | 17% | 24 |
+| FlashCUA | 74% | 26% | 50 |
 
 <sub>Each app was tested on different tasks, and some were harder than others, so this is not a ranking. Astro's 28 spoken requests ran on a simulated Mac with a real AI. <a href="docs/BENCHMARKS.md">All tests and sources</a></sub>
 
@@ -198,7 +198,7 @@ open build/Astro.app
 
 After a new build with the default signing, macOS may ask for the permissions again.
 
-See [Astro and the alternatives](docs/BENCHMARKS.md) for how many requests each gets right, and where the numbers come from.
+See [Astro and the alternatives](docs/BENCHMARKS.md) for how often each gets it right, and where the numbers come from.
 
 See the [changelog](CHANGELOG.md) for what is new, and what has not been tested yet.
 
