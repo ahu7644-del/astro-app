@@ -1,32 +1,32 @@
 # Astro and the alternatives
 
-How many requests each one gets right, and how many wrong. As of December 23, 2026.
+How often each one gets a request right, and how often wrong. As of December 23, 2026.
 
 > [!IMPORTANT]
-> **These apps have not been run on the same tasks yet.** Each row below is a different test, and some tests are much harder than others. A higher share in one row does not mean that app is better. This page says nothing about speed.
+> **These apps have not been run on the same tasks yet.** Each row below is a different test, and some tests are much harder than others. A higher percentage in one row does not mean that app is better. This page says nothing about speed.
 
 ## Right and wrong
 
-| App | Right | Wrong | Share right | Test | Who ran it |
+| App | Right | Wrong | Tries | Test | Who ran it |
 |:--|--:|--:|--:|:--|:--|
-| **Astro 0.9.0** | 26 | 2 | 93% | 28 everyday spoken requests on a simulated Mac | We did |
-| **Freefall** with `gpt-6-luna` | 26 | 4 | 87% | [Its own test tasks](https://theneuralfeed.com/tool-guide/freefall-voice-desktop-agent-2026) | Freefall |
-| **Freefall** with `claude-haiku-5.5` | 26 | 4 | 87% | [The same](https://theneuralfeed.com/tool-guide/freefall-voice-desktop-agent-2026) | Freefall |
-| **Freefall** with `gemini-3.1-flash-lite` | 20 | 10 | 67% | [The same](https://github.com/walidboulanouar/freefall) | Freefall |
-| **NanoSkydive** with a local model | 20 | 4 | 83% | [8 web page tasks, 3 times each](https://besk.tech/articles/openai-skydive-local-alternative), after a fix by the tester. Before it: 6 right, 18 wrong. | One reviewer |
-| **FlashCUA** | 37 | 13 | 74% | [50 desktop tasks](https://cmu-l3.github.io/blog/2026/flashcua/), harder than ours | Its makers |
+| **Astro 0.9.0** | 93% | 7% | 28 | 28 everyday spoken requests on a simulated Mac | We did |
+| **Freefall** with `gpt-6-luna` | 87% | 13% | 30 | [Its own test tasks](https://theneuralfeed.com/tool-guide/freefall-voice-desktop-agent-2026) | Freefall |
+| **Freefall** with `claude-haiku-5.5` | 87% | 13% | 30 | [The same](https://theneuralfeed.com/tool-guide/freefall-voice-desktop-agent-2026) | Freefall |
+| **Freefall** with `gemini-3.1-flash-lite` | 67% | 33% | 30 | [The same](https://github.com/walidboulanouar/freefall) | Freefall |
+| **NanoSkydive** with a local model | 83% | 17% | 24 | [8 web page tasks, 3 times each](https://besk.tech/articles/openai-skydive-local-alternative), after a fix by the tester. Before it: 25% right. | One reviewer |
+| **FlashCUA** | 74% | 26% | 50 | [50 desktop tasks](https://cmu-l3.github.io/blog/2026/flashcua/), harder than ours | Its makers |
 
-**No count of right and wrong found for:** Opensky and DeskDive as whole apps, Claude computer use in the Claude app, and Gemini for Mac.
+**No numbers for right and wrong found for:** Opensky and DeskDive as whole apps, Claude computer use in the Claude app, and Gemini for Mac.
 
 ## More about Astro's tests
 
 All with a real AI, `gpt-6-luna` through a ChatGPT plan. The spoken words and the Mac were simulated.
 
-| Test | Version | Right | Wrong | Share right |
+| Test | Version | Right | Wrong | Tries |
 |:--|:--|--:|--:|--:|
-| 28 everyday spoken requests | 0.9.0 | 26 | 2 | 93% |
-| 14 harder requests, 3 times each | A build shortly before 0.9.0 | 32 | 10 | 76% |
-| 16 tasks, 3 times each | 0.8.0 | 43 | 5 | 90% |
+| 28 everyday spoken requests | 0.9.0 | 93% | 7% | 28 |
+| 14 harder requests, 3 times each | A build shortly before 0.9.0 | 76% | 24% | 42 |
+| 16 tasks, 3 times each | 0.8.0 | 90% | 10% | 48 |
 
 - The 28 requests ran once.
 - Two kinds of request failed every time in the harder test: writing a new note while the app is busy, and “make a note that says … and switch to dark mode”.
