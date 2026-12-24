@@ -200,6 +200,8 @@ After a new build with the default signing, macOS may ask for the permissions ag
 
 See [Astro and the alternatives](docs/BENCHMARKS.md) for how often each gets it right, and where the numbers come from.
 
+See [The math in Astro](docs/MATH.md) for the formulas behind the pointer, the bubbles and the clicks, and the basics of how an AI model calculates.
+
 See the [changelog](CHANGELOG.md) for what is new, and what has not been tested yet.
 
 ## License
